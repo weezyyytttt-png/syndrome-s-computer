@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en" style>
+  <head>…</head>
+  <body>
+    <div id="__next">
+      <div class="__className_ed3928 css-iae2a6">
+        <div class="css-1w7dj12">
+          <!--$-->
+          <!--$-->
+          <!--$-->
+          <!--/$-->
+          <div class="css-18vt3nr" style="opacity: 1; filter: invert(0%);">
+            grid
+            <div>…</div>
+          </div>
+          <div class="css-15yke7j"></div>
+          <div>
+            <div class="chakra-stack css-3wt198" style="opacity: 1;" >
+              <div class="chakra-stack css-151i8h2">…</div> flex
+            </div>
+            <div class="css-993s3rt">
+              <div class="chakra-aspect-ratio css-xepncd">
+                ::before
+                <img 
+                  class="chakra-image css-1phd9a0" 
+                  alt="Omnidroid v.X9, Omni-directional, trans-universal articulation, bi-polar sensor cluster" 
+                  src="/images/omnidroids/x9.png" 
+                  style="filter: invert(0%);" 
+                />
+              </div> flex
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
